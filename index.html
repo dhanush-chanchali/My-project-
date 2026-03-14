@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Animals and Birds</title>
+
+<meta name="description" content="Animals and Birds Website">
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+<h1>Animals & Birds World</h1>
+
+<nav>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="contact.html">Contact</a>
+</nav>
+</header>
+
+
+<section class="intro">
+<h2>Welcome</h2>
+<p>This website shows some animals and birds with images and basic information.</p>
+</section>
+
+
+<section>
+<h2>Animals</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d">
+<h3>Lion</h3>
+<p>The lion is known as the king of the jungle.</p>
+</div>
+
+<div class="card">
+<img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46">
+<h3>Elephant</h3>
+<p>Elephants are the largest land animals.</p>
+</div>
+
+<div class="card">
+<img src="https://imgs.search.brave.com/QiUCkr3aRlfTNIUbAIrxtbxCEipNQZbt4CEkah5l4Oo/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzA0Lzg0LzM0LzI3/LzM2MF9GXzQ4NDM0/Mjc5NV91c2ltcnBI/WWpMNkZCREdJclZj/OVQ1RXdwNExCUUt4/dS5qcGc">
+<h3>Tiger</h3>
+<p>Tigers are powerful carnivorous animals.</p>
+</div>
+
+</div>
+</section>
+
+
+<section>
+<h2>Birds</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://imgs.search.brave.com/fi-5WJ3_oCAoUl9-r4QfmoIL0cY0qh7RxwYZfMZhFOM/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9zdGF0/aWMudmVjdGVlenku/Y29tL3N5c3RlbS9y/ZXNvdXJjZXMvdGh1/bWJuYWlscy8wMjcv/OTA0LzYzMi9zbWFs/bC9hLXZpYnJhbnQt/cGVhY29jay1kaXNw/bGF5cy1pdHMtbWFq/ZXN0aWMtYmVhdXR5/LWluLW5hdHVyZS1l/bGVnYW5jZS1nZW5l/cmF0ZWQtYnktYWkt/cGhvdG8uanBn">
+<h3>Peacock</h3>
+<p>The peacock is the national bird of India.</p>
+</div>
+
+<div class="card">
+<img src="https://imgs.search.brave.com/m8qgraUvQzdY7UL2J3w7FaCQe90017FzKfIxde_KOFc/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly93d3cu/c2h1dHRlcnN0b2Nr/LmNvbS9pbWFnZS1w/aG90by90aHJlZS12/aWJyYW50LXBhcnJv/dHMtcGVyY2hlZC1v/bi0yNjBudy0yNDc1/MjgwNzMxLmpwZw">
+<h3>Parrot</h3>
+<p>Parrots are colorful birds that can mimic sounds.</p>
+</div>
+
+<div class="card">
+<img src="https://imgs.search.brave.com/uUDJ4Fl5rIKbz291jfgCKnrLHdoU9Kt6_tRzDIor-P0/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/YnJpdGFubmljYS5j/b20vMjMvMTM3MzIz/LTAwNC04ODQ1MDRG/MS9iZWFrLWJhbGQt/ZWFnbGUuanBn">
+<h3>Eagle</h3>
+<p>Eagles are strong birds with excellent vision.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>©️ 2026 Animals & Birds Website</p>
+</footer>
+
+</body>
+<script>
+    document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let name=document.getElementById("name").value;
+
+document.getElementById("message").innerText=
+"Thank you "+name+" for your suggestion!";
+
+});
+</script>
+</html>
